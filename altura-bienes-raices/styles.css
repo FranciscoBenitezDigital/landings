@@ -243,6 +243,85 @@
     line-height:1.7;
   }
 
+  /* BROKER PROFILE */
+  .broker-profile{
+    padding:clamp(56px,8vw,88px) 24px;
+    background:#fff;
+  }
+  .broker-profile-inner{
+    width:100%;
+    max-width:1040px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:minmax(240px,0.85fr) minmax(0,1.15fr);
+    gap:clamp(32px,6vw,72px);
+    align-items:center;
+  }
+  .broker-profile-photo-wrap{
+    width:100%;
+    max-width:360px;
+    justify-self:center;
+  }
+  .broker-profile-photo{
+    width:100%;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    object-position:center 28%;
+    border:1px solid var(--line);
+    border-radius:6px;
+    box-shadow:0 16px 38px rgba(11,36,71,0.14);
+  }
+  .broker-profile-copy .eyebrow{margin-bottom:16px;}
+  .broker-profile-copy h2{
+    color:var(--navy);
+    font-size:clamp(26px,4vw,36px);
+    line-height:1.15;
+    letter-spacing:-0.02em;
+    margin-bottom:16px;
+  }
+  .broker-profile-copy .broker-lead{
+    color:var(--muted);
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:14px;
+  }
+  .broker-profile-copy p{
+    color:var(--text);
+    font-size:16px;
+    line-height:1.7;
+  }
+  .broker-profile-points{
+    list-style:none;
+    display:grid;
+    gap:10px;
+    margin-top:22px;
+  }
+  .broker-profile-points li{
+    position:relative;
+    padding-left:19px;
+    color:var(--text);
+    font-size:15px;
+  }
+  .broker-profile-points li::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0.62em;
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--gold);
+  }
+  .broker-profile-cta{margin-top:26px;}
+  @media (max-width:760px){
+    .broker-profile-inner{grid-template-columns:1fr;gap:30px;}
+    .broker-profile-photo-wrap{max-width:280px;}
+    .broker-profile-copy{text-align:center;}
+    .broker-profile-copy .eyebrow{margin-bottom:14px;}
+    .broker-profile-points{text-align:left;max-width:460px;margin:20px auto 0;}
+    .broker-profile-cta{margin-top:24px;}
+  }
+
   /* CONTACT */
   section.contact{
     background:var(--navy);
